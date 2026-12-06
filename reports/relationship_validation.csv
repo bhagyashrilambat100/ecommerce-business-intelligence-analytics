@@ -1,0 +1,16 @@
+check_type,table,columns,missing,duplicates,unmatched,status
+Primary key,customers,customer_id,0,0,0,PASS
+Primary key,orders,order_id,0,0,0,PASS
+Primary key,order_items,"order_id, order_item_id",0,0,0,PASS
+Primary key,payments,"order_id, payment_sequential",0,0,0,PASS
+Primary key,reviews,review_id,0,814,0,REVIEW
+Primary key,products,product_id,0,0,0,PASS
+Primary key,sellers,seller_id,0,0,0,PASS
+Primary key,category_translation,product_category_name,0,0,0,PASS
+Foreign key,orders,customer_id -> customers.customer_id,0,0,0,PASS
+Foreign key,order_items,order_id -> orders.order_id,0,0,0,PASS
+Foreign key,order_items,product_id -> products.product_id,0,0,0,PASS
+Foreign key,order_items,seller_id -> sellers.seller_id,0,0,0,PASS
+Foreign key,payments,order_id -> orders.order_id,0,0,0,PASS
+Foreign key,reviews,order_id -> orders.order_id,0,0,0,PASS
+Foreign key,products,product_category_name -> category_translation.product_category_name,610,0,13,REVIEW
