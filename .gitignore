@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw and processed datasets
+data/raw/*.csv
+data/processed/*.csv
+
+# Python environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Local secrets
+.env
+# Local SQLite databases
+data/processed/*.db
+data/processed/*.sqlite
+data/processed/*.sqlite3
