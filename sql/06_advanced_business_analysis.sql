@@ -1,5 +1,5 @@
 -- =========================================================
--- STEP 8: ADVANCED BUSINESS ANALYSIS
+-- ADVANCED BUSINESS ANALYSIS
 -- Database: Olist SQLite
 -- =========================================================
 
