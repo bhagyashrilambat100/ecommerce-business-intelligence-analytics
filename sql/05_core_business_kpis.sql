@@ -1,6 +1,6 @@
 -- =========================================================
 -- OLIST E-COMMERCE BUSINESS INTELLIGENCE
--- STEP 7: CORE BUSINESS KPI ANALYSIS
+-- CORE BUSINESS KPI ANALYSIS
 -- Database: SQLite
 -- =========================================================
 
